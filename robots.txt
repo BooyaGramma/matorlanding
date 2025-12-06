@@ -1,0 +1,8 @@
+# Mator - Block all crawlers until public launch
+User-agent: *
+Disallow: /
+
+# When ready for launch, replace with:
+# User-agent: *
+# Allow: /
+# Sitemap: https://mator.app/sitemap.xml
